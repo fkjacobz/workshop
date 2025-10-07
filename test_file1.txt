@@ -2,3 +2,10 @@ This is my 1st test file with my personal information
 Name - Iloabuchi Ugochukwu franklin
 email - fkjacobz@gmail.com
 phone - +2348148127207
+
+NIN - 35085300526
+State of Origin - Enugu state
+gender - Male 
+
+Age - Take a guss
+siblings  - 4
